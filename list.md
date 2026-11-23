@@ -17,19 +17,19 @@
 - [ALL I WANTED WAS YOU](https://www.youtube.com/watch?v=urotUMyI6Ds)
 - [angu - all around me (frenchcore)](https://www.youtube.com/watch?v=MqoO_ZPK1eo)
 - [ANGUISH, Lieless – the days](https://www.youtube.com/watch?v=vg3zdLoElsc)
-- ANIZYZ x vxcelm - Cold [Official AMV] [Solo Leveling]
-- anubasu-anubasu - LET'S GET [NXC] [VISUAL BY DNA]
-- anywhere
-- Apexx - I Go Insane [NXC]
-- Artemas - i like the way you kiss me (ANGUISH x ily bootleg)
-- astrosex
-- A-Wak - Helpless (kogJAM Remaster & Edit)
-- back to how we were (feat. enable secret)
-- BAD AND BOUJEE
-- balancebreaker - crossed the line (frenchcore)
-- beansclub - again (visualiser by autumnspectacle)
-- beansclub - જ⁀➴ᡣ𐭩 superstar4k! ૮꒰ ྀི ⸝⸝⸝ ྀི꒱ა
-- beantrance1
+- [ANIZYZ x vxcelm - Cold [Official AMV] [Solo Leveling]](https://www.youtube.com/watch?v=l03iNpZQGqU)
+- [anubasu-anubasu - LET'S GET [NXC] [VISUAL BY DNA]](https://www.youtube.com/watch?v=ZrR41mw1LJU)
+- [beansclub anywhere](https://www.youtube.com/watch?v=uVXDRv68Kl0)
+- [Apexx - I Go Insane [NXC]](https://www.youtube.com/watch?v=YDBZraXhoFY)
+- [Artemas - i like the way you kiss me (ANGUISH x ily bootleg)](https://www.youtube.com/watch?v=ET0SJ962dH0)
+- [astrosex](https://www.youtube.com/watch?v=9kZwB6p-g2I)
+- [A-Wak - Helpless (kogJAM Remaster & Edit)](https://www.youtube.com/watch?v=SRdlZE6_qcI)
+- [back to how we were (feat. enable secret) SOUNDCLOUD ](https://soundcloud.com/beansclub/backtohowwewere)
+- [BAD AND BOUJEE](https://www.youtube.com/watch?v=B0QaDb8RmFU)
+- [balancebreaker - crossed the line (frenchcore)](https://www.youtube.com/watch?v=lQTz4sM-fJY)
+- [beansclub - again (visualiser by autumnspectacle)](https://www.youtube.com/watch?v=-TVvflroWSw)
+- [beansclub - જ⁀➴ᡣ𐭩 superstar4k! ૮꒰ ྀི ⸝⸝⸝ ྀི꒱ა](https://www.youtube.com/watch?v=YjicIhblm6Y)
+- [beantrance1](https://www.youtube.com/watch?v=3XyQwkQTujY)
 - BEAUTIFUL GIRLS
 - [Billie Eilish - No Time To Die (Genetic Hardstyle Bootleg) \[NXC\]](https://www.youtube.com/watch?v=gh4aDxlTylA)
 - bljeta - la da die (frenchcore)
