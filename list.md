@@ -3,7 +3,7 @@
 - [10:35 (crystal rock remix) NXC'd](https://www.youtube.com/watch?v=xkKdzeqX1EQ)
 - [𝟣𝟥𝟣𝟦](https://www.youtube.com/watch?v=8eWaqclepmE)
 - [🖤 4get - bleed (frenchcore)](https://www.youtube.com/watch?v=r8UQ_pqNMy4)
-- 59
+- 59 HAWOLT MUSIC
 - [911](https://www.youtube.com/watch?v=EcdvLeYxaU4)
 - [Acreage - Essence (beansclub VIP)](https://www.youtube.com/watch?v=O6GgYzslseA)
 - [ADORE](https://www.youtube.com/watch?v=INFfQNfp7Ls)
@@ -30,28 +30,28 @@
 - [beansclub - again (visualiser by autumnspectacle)](https://www.youtube.com/watch?v=-TVvflroWSw)
 - [beansclub - જ⁀➴ᡣ𐭩 superstar4k! ૮꒰ ྀི ⸝⸝⸝ ྀི꒱ა](https://www.youtube.com/watch?v=YjicIhblm6Y)
 - [beantrance1](https://www.youtube.com/watch?v=3XyQwkQTujY)
-- BEAUTIFUL GIRLS
+- [BEAUTIFUL GIRLS](https://www.youtube.com/watch?v=h7s1Xnhp4Fo)
 - [Billie Eilish - No Time To Die (Genetic Hardstyle Bootleg) \[NXC\]](https://www.youtube.com/watch?v=gh4aDxlTylA)
-- bljeta - la da die (frenchcore)
-- Bonnie & Clyde
-- breathe..
-- BURDEN
-- can't tame her
-- CARAMELLDANSEN (Aoki Hardstyle)
-- Careless Whisper (Hardstyle)
-- ✯cenobia✯ - ✯stars✯ (beansclub VIP)
+- [bljeta - la da die (frenchcore)](https://www.youtube.com/watch?v=T2iei9orWS8)
+- [Bonnie & Clyde](https://www.youtube.com/watch?v=zSpBARsKV1k)
+- [breathe..](https://www.youtube.com/watch?v=ldIqbmRCl5E)
+- [BURDEN](https://www.youtube.com/watch?v=qoaNe6zoioI)
+- [can't tame her](https://www.youtube.com/watch?v=3tbQncx1PhY)
+- [CARAMELLDANSEN (Aoki Hardstyle)](https://www.youtube.com/watch?v=m6_m8cOFf4U)
+- [eto Careless Whisper (Hardstyle)](https://www.youtube.com/watch?v=4fWfWbZSAUQ)
+- [✯cenobia✯ - ✯stars✯ (beansclub VIP)](https://www.youtube.com/watch?v=p2aj1lSrYF0)
 - [Changes](https://www.youtube.com/watch?v=NTp77JN_RmQ)
-- Charli xcx - girl, so confusing featuring lorde (Gravagerz remix)
-- CHEMICALS
-- CINEMA
-- circus
-- cold - when the night comes (frenchcore)
-- 𝑪𝒐𝒎𝒆, 𝒃𝒓𝒆𝒂𝒌 𝒎𝒆 𝒅𝒐𝒘𝒏
-- Come Get Away ♡
-- CRASH AND BURN
-- Darling In The Franxx - KISS OF DEATH (Alzion Bootleg) (Hardstyle)
-- DEEZL - AEON [NXC]
-- dipper - kill me slow (techno)
+- [Charli xcx - girl, so confusing featuring lorde (Gravagerz remix)](https://www.youtube.com/watch?v=Prhg4R8S6p8)
+- [eto CHEMICALS](https://www.youtube.com/watch?v=t-FcXkSDMTQ)
+- [Lieless CINEMA](https://www.youtube.com/watch?v=DV_fREfQdSw)
+- [britney spears circus(awaksincetoday sextrance bootleg)](https://www.youtube.com/watch?v=qST6IOjmhB8)
+- [cold - when the night comes (frenchcore)](https://www.youtube.com/watch?v=Xswyk8vhH4Q)
+- [𝑪𝒐𝒎𝒆, 𝒃𝒓𝒆𝒂𝒌 𝒎𝒆 𝒅𝒐𝒘𝒏](https://www.youtube.com/watch?v=3B1rfjr1gXY)
+- [Ultra - Come Get Away ♡](https://www.youtube.com/watch?v=rBhRX5A1gRM)
+- [eto - CRASH AND BURN](https://www.youtube.com/watch?v=FTQaUV4mLKk)
+- [Darling In The Franxx - KISS OF DEATH (Alzion Bootleg) (Hardstyle)](https://www.youtube.com/watch?v=Kx3RuXz1lxM)
+- [DEEZL - AEON [NXC]](https://www.youtube.com/watch?v=tGR2YHazDIg)
+- [dipper - kill me slow (techno)](https://www.youtube.com/watch?v=gGXk15F6FRU)
 - DONT STOP THE MUSIC
 - 𝗗𝘂𝘀𝗸 𝘁𝗶𝗹𝗹 𝗗𝗮𝘄𝗻
 - enable secret, AITANA★★OFICIAL - HEARTBEAT
