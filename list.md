@@ -122,8 +122,8 @@
 - [November Skies (Vlado x Richy George Remix) [NXC]](https://www.youtube.com/watch?v=znjJlVwoYQo)
 - [oblivios - alone (frenchcore)](https://www.youtube.com/watch?v=ZcHV58C6Gqc)
 - [oblivios - need (frenchcore)](https://www.youtube.com/watch?v=KeR4khctM4g)
-- Omoi - Teo (Frenchcore bootleg)
-- on a night like this
+- [Omoi - Teo (Frenchcore bootleg)](https://www.youtube.com/watch?v=C8FfJhXf5o4)
+- [awakesincetoday - on a night like this](https://www.youtube.com/watch?v=WTf8hoNwjEo) Yeet upload
 - Only One
 - Porter Robinson - Everything Goes On (Jomarijan Hardstyle Remix)
 - RED
