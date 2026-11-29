@@ -52,76 +52,76 @@
 - [Darling In The Franxx - KISS OF DEATH (Alzion Bootleg) (Hardstyle)](https://www.youtube.com/watch?v=Kx3RuXz1lxM)
 - [DEEZL - AEON [NXC]](https://www.youtube.com/watch?v=tGR2YHazDIg)
 - [dipper - kill me slow (techno)](https://www.youtube.com/watch?v=gGXk15F6FRU)
-- DONT STOP THE MUSIC
-- 𝗗𝘂𝘀𝗸 𝘁𝗶𝗹𝗹 𝗗𝗮𝘄𝗻
-- enable secret, AITANA★★OFICIAL - HEARTBEAT
-- FEEL IT STILL
-- fell for you
-- Flerian & AGONY - Die In My Sleep [AMV]
-- flerian - so far so fake (hardstyle)
-- Flowers (Hardstyle)
-- FORGET YOU
-- G0b4cK - sign offline X lil BaeBlade
-- Gareth Emery - Youll Be OK Ft. Annabel [Phunk D Edit]
-- good 4 u
-- Gracie Abrams - I miss you, I’m sorry (hardtekk remix)
-- griffnjoz hook line n sinker
-- gustav - secret love my escape ★
-- Halsey - Without Me | angst Bootleg
-- Hear Me Now
-- hellwalker
-- Hero
-- hideaway
-- 𝖍𝖎𝖙 𝖒𝖞 𝖍𝖊𝖆𝖗𝖙 🤍
-- Hurt Me More
-- I don't want to live forever (W Tekk Remix)
-- in and out of love
-- inoqx - decode (frenchcore)
-- inoqx - Fading Echoes
-- Inoqx & molly - SHARP AND COLD (Official Video)
-- 𝑰 𝑾𝑨𝑻𝑪𝑯 𝑻𝑯𝑬 𝑴𝑶𝑶𝑵
-- I Will Never Cry Again
-- I Woudn't Mind It (Frenchcore)
-- just somebody i used to know
-- KNIFE UNDER MY PILLOW
-- la la la la la
-- Levenkhan - Save That Shit
-- Lieb mich ft. Hexia
-- Lieless - Addicted
-- Lieless - I Cant Say No
-- life in her yet
-- Lily Rose Depp - World Class Sinner _ I'm A Freak (SoFTT Edit)
-- Living Life, In The Night
-- LONELY LONELY
-- lost myself in you (frenchcore)
-- LOVELY NIGHTCORE HARDSTYLE SPED UP
-- Luuna & Lieless & Yarimov - Children
-- Lysard - Nobody New
-- ʟɪɢʜᴛɴɪɴɢ
-- Mad Luv
-- matya - spinning endlessly (frenchcore)
-- Megan Thee Stallion & Dua Lipa - Sweetest Pie (Raskal Bootleg)
+- [DONT STOP THE MUSIC](https://www.youtube.com/watch?v=IQMuFoA3ono)
+- [𝗗𝘂𝘀𝗸 𝘁𝗶𝗹𝗹 𝗗𝗮𝘄𝗻](https://www.youtube.com/watch?v=coDBOYcx5Jc)
+- [enable secret, AITANA★★OFICIAL - HEARTBEAT](https://www.youtube.com/watch?v=zcpaSC36yFM)
+- [FEEL IT STILL](https://www.youtube.com/watch?v=evpiGqaMmMo)
+- [fell for you](https://www.youtube.com/watch?v=_z6LlSwb27I)
+- [Flerian & AGONY - Die In My Sleep [AMV]](https://www.youtube.com/watch?v=fjVSo08nEEI)
+- [flerian - so far so fake (hardstyle)](https://www.youtube.com/watch?v=R8sl2RhB64Y)
+- [Flowers (Hardstyle)](https://www.youtube.com/watch?v=mDZ4IvnF0D4)
+- [FORGET YOU](https://www.youtube.com/watch?v=y_fwm8sBkWs)
+- [G0b4cK - sign offline X lil BaeBlade](https://www.youtube.com/watch?v=-qkSq3tZD40) yeet has a private version of this with the inducted screenshot lmao
+- [Gareth Emery - Youll Be OK Ft. Annabel [Phunk D Edit]](https://www.youtube.com/watch?v=Z-FAleUViZA)
+- [good 4 u](https://www.youtube.com/watch?v=TuowXUZzWt0)
+- [Gracie Abrams - I miss you, I’m sorry (hardtekk remix)](https://www.youtube.com/watch?v=1XZhghd8hb4)
+- [griffnjoz hook line n sinker](https://www.youtube.com/watch?v=6cpy_-8JwFE)
+- [gustav - secret love my escape ★](https://www.youtube.com/watch?v=fuD1v1gqU8k)
+- [Halsey - Without Me | angst Bootleg REUPLOADED](https://www.youtube.com/watch?v=Cz8GElbjF4k)
+- [Hear Me Now](https://www.youtube.com/watch?v=wRLGwcXa96g)
+- [Exodia hellwalker](https://www.youtube.com/watch?v=g5rTNMO1MLo)
+- [eto - Hero](https://www.youtube.com/watch?v=OA-axobejOg)
+- [Lieless - hideaway](https://www.youtube.com/watch?v=FtEkaeQIg-8)
+- [Firgi 𝖍𝖎𝖙 𝖒𝖞 𝖍𝖊𝖆𝖗𝖙 🤍](https://www.youtube.com/watch?v=e8Z5Acp_Lk4)
+- [Ultra - Hurt Me More](https://www.youtube.com/watch?v=UzHcsz_Y8JM)
+- [I don't want to live forever (W Tekk Remix)](https://www.youtube.com/watch?v=kj8Sbe_8vaw)
+- [beansclub - in and out of love](https://www.youtube.com/watch?v=BK3CLVijpcQ)
+- [inoqx - decode (frenchcore)](https://www.youtube.com/watch?v=63nyijMW6sc)
+- [inoqx - Fading Echoes](https://www.youtube.com/watch?v=amI8claeD2c)
+- [Inoqx & molly - SHARP AND COLD (Official Video)](https://www.youtube.com/watch?v=AggTDSGHVs8)
+- [Lieless - 𝑰 𝑾𝑨𝑻𝑪𝑯 𝑻𝑯𝑬 𝑴𝑶𝑶𝑵](https://www.youtube.com/watch?v=v5Mm7u2CN40)
+- [Ultra I Will Never Cry Again](https://www.youtube.com/watch?v=bgJpmmGKMiM)
+- [I Woudn't Mind It (Frenchcore)](https://www.youtube.com/watch?v=9i1cvXU1fiw)
+- [kyoto - just somebody i used to know](https://www.youtube.com/watch?v=zk0eTWm2GXc)
+- [eto - KNIFE UNDER MY PILLOW](https://www.youtube.com/watch?v=HrwyKC1C9VM)
+- [eto - la la la la la](https://www.youtube.com/watch?v=KWohTlTkzIQ)
+- Levenkhan - Save That Shit (GONE IDK)
+- [Lieb mich ft. Hexia](https://www.youtube.com/watch?v=S15oWF-9UuM)
+- [Lieless - Addicted](https://www.youtube.com/watch?v=oMH1wyC44z8)
+- [Lieless - I Cant Say No](https://www.youtube.com/watch?v=mqbhp-wzvrs)
+- [Lieless - life in her yet](https://www.youtube.com/watch?v=1_mvp_Td0J4)
+- [Lily Rose Depp - World Class Sinner _ I'm A Freak (SoFTT Edit)](https://www.youtube.com/watch?v=CqdUIOSUCyw)
+- [Lieless - Living Life, In The Night](https://www.youtube.com/watch?v=zP7VCWYiiFw)
+- [TEARSTEKK - LONELY LONELY](https://www.youtube.com/watch?v=OSDW-0Qkwc8)
+- [lost myself in you (frenchcore)](https://www.youtube.com/watch?v=C4C-TdLqdAo)
+- [LOVELY NIGHTCORE HARDSTYLE SPED UP](https://www.youtube.com/watch?v=6GBU5bDzXEs)
+- [Luuna & Lieless & Yarimov - Children](https://www.youtube.com/watch?v=_YIVitXGA4M)
+- [Lysard - Nobody New](https://www.youtube.com/watch?v=ZtiNa9kJBWs)
+- [eto - ʟɪɢʜᴛɴɪɴɢ](https://www.youtube.com/watch?v=GyytVgwxYXk)
+- [eto - Mad Luv](https://www.youtube.com/watch?v=z8qGq1sMRvI)
+- [matya - spinning endlessly (frenchcore)](https://www.youtube.com/watch?v=1sW8EKmA2Ag)
+- [Megan Thee Stallion & Dua Lipa - Sweetest Pie (Raskal Bootleg)](https://www.youtube.com/watch?v=D2DKgVVT8Y4)
 - [𝓜𝓮𝓶𝓸𝓻𝓲𝓮𝓼 💙](https://www.youtube.com/watch?v=Lh1mGaOo8fY)
-- Metrik - We Got It (BalanceBreaker Frenchcore Remix)
-- Molly, Lieless & Spooky - Won't Stop Turning
-- mollywater x kyoto - prisoner
-- monsoon - tokio hotel psychomandstrance cover by KEL
-- moretekk - black widow (frenchcore)
-- moth to a flame
-- ♡
-- 🇱🇴🇻🇪🇸🇮🇨🇰 🇬🇮🇷🇱🇸
-- 💔
-- 🦋
-- Mqx - Get Away (ft. ilysmoke) (Extended Mix)
-- murder on my mind
-- MYST - Find You [NXC]
-- NÃO FOSSE TÃO TARDE (FRENCHCORE)
-- never4ever
-- NEVERMORE
-- Nexeri, RIELL - Crown (Nalestar Remix) [NXC]
-- November Skies (Vlado x Richy George Remix) [NXC]
-- oblivios - alone (frenchcore)
-- oblivios - need (frenchcore)
+- [Metrik - We Got It (BalanceBreaker Frenchcore Remix)](https://www.youtube.com/watch?v=6tAPCLtIJ4s)
+- [Molly, Lieless & Spooky - Won't Stop Turning](https://www.youtube.com/watch?v=44MpC38Q8Hg)
+- [mollywater x kyoto - prisoner](https://www.youtube.com/watch?v=pU5MNB3sY7Y)
+- monsoon - tokio hotel psychomandstrance cover by KEL (Can only find Osu beatmap lol)
+- [moretekk - black widow (frenchcore)](https://www.youtube.com/watch?v=HuJNjbfj4zQ)
+- [eto - moth to a flame](https://www.youtube.com/watch?v=TvxB5Qcq8Xk)
+- [Lieless - ♡](https://www.youtube.com/watch?v=j5nsDZDcnmk)
+- [eto - LOVESICKGIRLS](https://www.youtube.com/watch?v=x3YSpFcxH_M)
+- [cream - 💔](https://www.youtube.com/watch?v=6ruERgReHtw)
+- [Depression - 🦋](https://www.youtube.com/watch?v=56CFv-_b7XA)
+- [Mqx - Get Away (ft. ilysmoke) (Extended Mix)](https://www.youtube.com/watch?v=Xtlhh1XwTmk)
+- [nalideathyo - murder on my mind](https://www.youtube.com/watch?v=q_vAkVwnm9Y)
+- [MYST - Find You [NXC]](https://www.youtube.com/watch?v=idGkS085CoA)
+- [molly - NÃO FOSSE TÃO TARDE (FRENCHCORE)](https://www.youtube.com/watch?v=DDO32lQt3jY)
+- [firgi - never4ever](https://www.youtube.com/watch?v=h_eEvw-ekAU)
+- NEVERMORE (DELETED IDK)
+- [Nexeri, RIELL - Crown (Nalestar Remix) [NXC]](https://www.youtube.com/watch?v=_7sYDKStMQg)
+- [November Skies (Vlado x Richy George Remix) [NXC]](https://www.youtube.com/watch?v=znjJlVwoYQo)
+- [oblivios - alone (frenchcore)](https://www.youtube.com/watch?v=ZcHV58C6Gqc)
+- [oblivios - need (frenchcore)](https://www.youtube.com/watch?v=KeR4khctM4g)
 - Omoi - Teo (Frenchcore bootleg)
 - on a night like this
 - Only One
