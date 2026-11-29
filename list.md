@@ -124,16 +124,16 @@
 - [oblivios - need (frenchcore)](https://www.youtube.com/watch?v=KeR4khctM4g)
 - [Omoi - Teo (Frenchcore bootleg)](https://www.youtube.com/watch?v=C8FfJhXf5o4)
 - [awakesincetoday - on a night like this](https://www.youtube.com/watch?v=WTf8hoNwjEo) Yeet upload
-- Only One
-- Porter Robinson - Everything Goes On (Jomarijan Hardstyle Remix)
-- RED
-- reffect - DESOLATE [Frenchcore]
-- reload
-- RETTUNGSMISSION
-- Running in the Night
-- Running With The Wolves
-- SATELLITE
-- SAVING LIGHT
+- [Only One](https://www.youtube.com/watch?v=kZyd2CoFRrI)
+- [Porter Robinson - Everything Goes On (Jomarijan Hardstyle Remix)](https://www.youtube.com/watch?v=rdpEszE54Kw)
+- [eto - RED](https://www.youtube.com/watch?v=fUMgZEyhbFw)
+- [reffect - DESOLATE [Frenchcore]](https://www.youtube.com/watch?v=mRq2pOwAofE)
+- [reload](https://www.youtube.com/watch?v=Z_-f9ELBxZw)
+- [molly - RETTUNGSMISSION](https://www.youtube.com/watch?v=bdSGX0IkuIc)
+- [Ultra - Running in the Night](https://www.youtube.com/watch?v=H-z4pjRSq_g)
+- [molly - Running With The Wolves](https://www.youtube.com/watch?v=ifLG5GfNzjA)
+- [elf - SATELLITE](https://www.youtube.com/watch?v=-orxUQtoqqY)
+- [eto - SAVING LIGHT](https://www.youtube.com/watch?v=mM8jRaa_jMo)
 - senua - nothing to me (frenchcore)
 - senua - slowly killing me (frenchcore)
 - Senua - Upside Down
